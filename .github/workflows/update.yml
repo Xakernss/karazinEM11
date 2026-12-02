@@ -16,8 +16,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: python fetch_schedule.py
+      - name: Домашні завдання з Moodle
+        continue-on-error: true   # збій Moodle не має зупиняти оновлення розкладу
+        env:
+          MOODLE_ICS_URL: ${{ secrets.MOODLE_ICS_URL }}
+        run: python fetch_homework.py
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add schedule.json
-          git diff --staged --quiet || (git commit -m "Обновление расписания" && git push)
+          git add schedule.json homework.json
+          git diff --staged --quiet || (git commit -m "Обновление расписания и заданий" && git push)
