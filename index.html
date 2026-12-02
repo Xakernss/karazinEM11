@@ -128,6 +128,25 @@ footer{padding:32px 16px;text-align:center;color:var(--mute);font-size:.9rem}
  .board summary{pointer-events:none;list-style:none}
  .board summary::-webkit-details-marker{display:none}
 }
+.hwcol{margin-top:20px}
+.hw{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}
+.hw small{display:block;color:var(--mute)}
+.hw a{display:block;font-weight:500;text-decoration:none}
+.hw a:hover{text-decoration:underline}
+.hw .due.soon{color:var(--err);font-weight:600}
+@media (min-width:1280px){
+ .wrap,.layout{max-width:1400px}
+ .layout{grid-template-columns:260px minmax(0,1fr) 300px;gap:0 24px}
+ .hwcol{grid-column:1;grid-row:1;position:sticky;top:12px;align-self:start;margin-top:36px;max-height:calc(100vh - 24px);overflow-y:auto}
+ main{grid-column:2}
+ aside{grid-column:3}
+ #hw summary{pointer-events:none;list-style:none}
+ #hw summary::-webkit-details-marker{display:none}
+}
+@media (min-width:900px) and (max-width:1279px){
+ .hwcol{grid-column:1/-1;grid-row:1}
+ main,aside{grid-row:2}
+}
 @media (max-width:520px){
  .wrap,.layout{padding:0 12px}
  nav button{padding:12px 10px;font-size:.95rem}
@@ -155,6 +174,9 @@ footer{padding:32px 16px;text-align:center;color:var(--mute);font-size:.9rem}
 </div></nav>
 <div class="wrap"><div class="admbar" id="admBar" hidden>🔑 Режим адміна: на вкладці «Розклад» можна скасовувати пари та міняти посилання.</div><div class="nn" id="nn"></div></div>
 <div class="layout">
+<div class="hwcol"><details class="board" id="hw"><summary>Домашнє завдання <span id="hwCount"></span></summary>
+<div id="hwList"><p class="empty">Завантаження…</p></div>
+<p class="cal-leg">З <a href="https://moodle.karazin.ua/my/" target="_blank" rel="noopener noreferrer">Moodle</a><span id="hwUpd"></span></p></details></div>
 <aside><details class="board" id="board" open><summary>Календар <span id="bCount"></span></summary>
 <div id="calGrid"></div>
 <p class="cal-leg"><i class="b"></i>день народження<i class="a"></i>оголошення</p>
@@ -202,7 +224,7 @@ footer{padding:32px 16px;text-align:center;color:var(--mute);font-size:.9rem}
 </div>
 </section>
 </main></div>
-<footer>Версія сайту 31 · Розклад оновлюється автоматично з <a href="https://online.karazin.ua:1443/cgi-bin/timetable.cgi?n=700" target="_blank" rel="noopener noreferrer">офіційного сайту</a> · <button class="lnk" id="admLink" type="button">Вхід для адміна</button></footer>
+<footer>Версія сайту 32 · Розклад оновлюється автоматично з <a href="https://online.karazin.ua:1443/cgi-bin/timetable.cgi?n=700" target="_blank" rel="noopener noreferrer">офіційного сайту</a> · <button class="lnk" id="admLink" type="button">Вхід для адміна</button></footer>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -570,6 +592,22 @@ $("p-admin").addEventListener("click",async e=>{
 async function loadOv(){   // скасовані пари й посилання з таблиці (публічно)
  try{const j=await get("action=overrides"), sig=JSON.stringify(j); if(sig===ovSig) return; ovSig=sig; setOV(j); refreshOv()}catch(e){}
 }
+
+// ---- домашні завдання з Moodle (homework.json) ----
+let HW=null;
+function renderHw(){
+ if(!HW) return;
+ const now=Date.now(), list=HW.items.filter(x=>Date.parse(x.due)>now);
+ $("hwCount").textContent=list.length?"("+list.length+")":"";
+ $("hwList").innerHTML=list.map(x=>{const t=new Date(x.due), soon=t-now<172800000;
+  const at=t.toLocaleString("uk-UA",{timeZone:"Europe/Kyiv",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+  return `<div class="hw"><small>${esc(x.course)}</small><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a><small class="due${soon?" soon":""}">до ${esc(at)}</small></div>`}).join("")
+  ||`<p class="empty">${HW.updated?"Найближчих дедлайнів у Moodle немає.":"Moodle ще не підключено."}</p>`;
+ $("hwUpd").textContent=HW.updated?" · оновлено "+HW.updated:"";
+}
+const wide=matchMedia("(min-width:1280px)"), hwOpen=()=>{if(wide.matches)$("hw").open=true};
+$("hw").open=wide.matches; wide.addEventListener("change",hwOpen);
+fetch("homework.json?t="+Date.now()).then(r=>r.json()).then(j=>{HW=j;renderHw();setInterval(renderHw,60000)}).catch(()=>{$("hwList").innerHTML='<p class="empty">Не вдалося завантажити завдання.</p>'});
 
 // ---- запуск ----
 $("bAuthor").value=LS.get("gauthor")||"";
