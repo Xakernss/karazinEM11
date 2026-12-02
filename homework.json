@@ -1,1 +1,68 @@
-{"updated": "", "items": []}
+{
+ "updated": "2026-12-02 20:07",
+ "items": [
+  {
+   "id": "551244",
+   "course": "АнглЕМ1Карп",
+   "title": "Тематична робота осінь 2026 закрито",
+   "due": "2026-11-27T23:58+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1795816680"
+  },
+  {
+   "id": "540923",
+   "course": "ЕкЗарКр",
+   "title": "Строк Виконана СКР спливає",
+   "due": "2026-11-28T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1795816800"
+  },
+  {
+   "id": "540919",
+   "course": "ЕкЗарКр",
+   "title": "Строк Додаткове завдання (заохочувальні бали) спливає",
+   "due": "2026-12-01T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796076000"
+  },
+  {
+   "id": "558115",
+   "course": "ІУ:ЦВ",
+   "title": "Строк Семінарські заняття спливає",
+   "due": "2026-12-01T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796076000"
+  },
+  {
+   "id": "553568",
+   "course": "ЕкЗарКр",
+   "title": "Строк Завдання 5 спливає",
+   "due": "2026-12-03T23:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796331600"
+  },
+  {
+   "id": "533501",
+   "course": "Інформатикa",
+   "title": "Відвідування",
+   "due": "2026-12-10T13:40+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796902800"
+  },
+  {
+   "id": "566360",
+   "course": "ОсновиНаціональногоСпротиву",
+   "title": "Практика 1 закрито",
+   "due": "2026-12-19T12:28+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797676080"
+  },
+  {
+   "id": "566361",
+   "course": "ОсновиНаціональногоСпротиву",
+   "title": "Практика 2 закрито",
+   "due": "2026-12-19T12:30+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797676200"
+  },
+  {
+   "id": "542201",
+   "course": "Інформатикa",
+   "title": "Відвідування",
+   "due": "2026-12-24T13:40+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798112400"
+  }
+ ]
+}
