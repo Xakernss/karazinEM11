@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 16:07",
+ "updated": "2026-12-04 11:23",
  "items": [
   {
    "id": "540919",
@@ -9,18 +9,18 @@
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796076000"
   },
   {
-   "id": "558115",
-   "course": "ІУ:ЦВ",
-   "title": "Строк Семінарські заняття спливає",
-   "due": "2026-12-01T00:00+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796076000"
-  },
-  {
    "id": "553568",
    "course": "ЕкЗарКр",
    "title": "Строк Завдання 5 спливає",
    "due": "2026-12-03T23:00+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796331600"
+  },
+  {
+   "id": "481774",
+   "course": "ІУ:ЦВ",
+   "title": "Строк Підсумковий семестровий іспит спливає",
+   "due": "2026-12-10T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796853600"
   },
   {
    "id": "533501",
