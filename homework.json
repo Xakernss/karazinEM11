@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:03",
+ "updated": "2026-12-05 16:53",
  "items": [
   {
    "id": "540919",
@@ -14,20 +14,6 @@
    "title": "Строк Завдання 5 спливає",
    "due": "2026-12-03T23:00+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796331600"
-  },
-  {
-   "id": "571055",
-   "course": "ЕкЗарКр",
-   "title": "Екзамен доступно",
-   "due": "2026-12-05T10:10+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796458200"
-  },
-  {
-   "id": "571056",
-   "course": "ЕкЗарКр",
-   "title": "Екзамен закрито",
-   "due": "2026-12-05T11:30+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796463000"
   },
   {
    "id": "481774",
