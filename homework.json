@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 01:36",
+ "updated": "2026-12-06 16:52",
  "items": [
   {
    "id": "553568",
@@ -7,6 +7,13 @@
    "title": "Строк Завдання 5 спливає",
    "due": "2026-12-03T23:00+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796331600"
+  },
+  {
+   "id": "571290",
+   "course": "Правознавство-II",
+   "title": "Питання для обговорення на практичному занятті 07.12.2026",
+   "due": "2026-12-07T13:53+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796644380"
   },
   {
    "id": "481774",
@@ -21,6 +28,13 @@
    "title": "Відвідування",
    "due": "2026-12-10T13:40+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796902800"
+  },
+  {
+   "id": "571291",
+   "course": "Правознавство-II",
+   "title": "Питання для обговорення на практичному занятті 11.12.2026",
+   "due": "2026-12-11T13:53+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796989980"
   },
   {
    "id": "566360",
