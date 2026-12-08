@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 16:52",
+ "updated": "2026-12-08 19:25",
  "items": [
   {
    "id": "553568",
@@ -16,13 +16,6 @@
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796644380"
   },
   {
-   "id": "481774",
-   "course": "ІУ:ЦВ",
-   "title": "Строк Підсумковий семестровий іспит спливає",
-   "due": "2026-12-10T00:00+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796853600"
-  },
-  {
    "id": "533501",
    "course": "Інформатикa",
    "title": "Відвідування",
@@ -35,6 +28,13 @@
    "title": "Питання для обговорення на практичному занятті 11.12.2026",
    "due": "2026-12-11T13:53+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796989980"
+  },
+  {
+   "id": "571948",
+   "course": "ІУ:ЦВ",
+   "title": "Строк ПОТОЧНЕ СЕМЕСТРОВЕ ОЦІНЮВАННЯ ДЕННА ФОРМА НАВЧАННЯ ЕКОНОМІЧНИЙ ФАКУЛЬТЕТ спливає",
+   "due": "2026-12-15T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797285600"
   },
   {
    "id": "566360",
