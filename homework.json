@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 05:01",
+ "updated": "2026-12-09 21:39",
  "items": [
   {
    "id": "571290",
@@ -7,6 +7,20 @@
    "title": "Питання для обговорення на практичному занятті 07.12.2026",
    "due": "2026-12-07T13:53+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796644380"
+  },
+  {
+   "id": "558115",
+   "course": "ІУ:ЦВ",
+   "title": "Строк Семінарські заняття спливає",
+   "due": "2026-12-09T17:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796828400"
+  },
+  {
+   "id": "481774",
+   "course": "ІУ:ЦВ",
+   "title": "Строк Підсумковий семестровий іспит спливає",
+   "due": "2026-12-10T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796853600"
   },
   {
    "id": "533501",
