@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 21:39",
+ "updated": "2026-12-11 10:43",
  "items": [
   {
    "id": "571290",
@@ -7,13 +7,6 @@
    "title": "Питання для обговорення на практичному занятті 07.12.2026",
    "due": "2026-12-07T13:53+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796644380"
-  },
-  {
-   "id": "558115",
-   "course": "ІУ:ЦВ",
-   "title": "Строк Семінарські заняття спливає",
-   "due": "2026-12-09T17:00+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796828400"
   },
   {
    "id": "481774",
@@ -37,13 +30,6 @@
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796989980"
   },
   {
-   "id": "571948",
-   "course": "ІУ:ЦВ",
-   "title": "Строк ПОТОЧНЕ СЕМЕСТРОВЕ ОЦІНЮВАННЯ ДЕННА ФОРМА НАВЧАННЯ ЕКОНОМІЧНИЙ ФАКУЛЬТЕТ спливає",
-   "due": "2026-12-15T00:00+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797285600"
-  },
-  {
    "id": "566360",
    "course": "ОсновиНаціональногоСпротиву",
    "title": "Практика 1 закрито",
@@ -56,6 +42,13 @@
    "title": "Практика 2 закрито",
    "due": "2026-12-19T12:30+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797676200"
+  },
+  {
+   "id": "571948",
+   "course": "ІУ:ЦВ",
+   "title": "Строк ПОТОЧНЕ СЕМЕСТРОВЕ ОЦІНЮВАННЯ ДЕННА ФОРМА НАВЧАННЯ спливає",
+   "due": "2026-12-20T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797717600"
   },
   {
    "id": "542201",
