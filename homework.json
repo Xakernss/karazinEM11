@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:43",
+ "updated": "2026-12-12 06:45",
  "items": [
   {
    "id": "571290",
@@ -28,6 +28,13 @@
    "title": "Питання для обговорення на практичному занятті 11.12.2026",
    "due": "2026-12-11T13:53+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1796989980"
+  },
+  {
+   "id": "571294",
+   "course": "Правознавство-II",
+   "title": "Строк Контрольна робота спливає",
+   "due": "2026-12-12T15:20+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797081600"
   },
   {
    "id": "566360",
