@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:34",
+ "updated": "2026-12-18 13:45",
  "items": [
   {
    "id": "566360",
@@ -30,11 +30,25 @@
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797717600"
   },
   {
+   "id": "576796",
+   "course": "Правознавство-II",
+   "title": "КІНЦЕВИЙ СТРОК ВИКОНАННЯ ПРАКТИЧНИХ ЗАВДАНЬ",
+   "due": "2026-12-20T13:17+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797765420"
+  },
+  {
    "id": "542201",
    "course": "Інформатикa",
    "title": "Відвідування",
    "due": "2026-12-24T13:40+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798112400"
+  },
+  {
+   "id": "576597",
+   "course": "ЕМ1ДІМНім2026",
+   "title": "Залікова робота (зимовий семестр) доступно",
+   "due": "2026-12-25T12:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798192800"
   }
  ]
 }
