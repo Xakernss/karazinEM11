@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 13:45",
+ "updated": "2026-12-18 19:04",
  "items": [
   {
    "id": "566360",
@@ -35,6 +35,20 @@
    "title": "КІНЦЕВИЙ СТРОК ВИКОНАННЯ ПРАКТИЧНИХ ЗАВДАНЬ",
    "due": "2026-12-20T13:17+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1797765420"
+  },
+  {
+   "id": "576826",
+   "course": "АнглЕМ1Карп",
+   "title": "Final test autumn 2026 доступно",
+   "due": "2026-12-23T10:15+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798013700"
+  },
+  {
+   "id": "576827",
+   "course": "АнглЕМ1Карп",
+   "title": "Final test autumn 2026 закрито",
+   "due": "2026-12-23T11:30+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798018200"
   },
   {
    "id": "542201",
