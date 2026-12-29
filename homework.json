@@ -1,26 +1,19 @@
 {
- "updated": "2026-12-29 03:21",
+ "updated": "2026-12-29 16:12",
  "items": [
-  {
-   "id": "542201",
-   "course": "Інформатикa",
-   "title": "Відвідування",
-   "due": "2026-12-24T13:40+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798112400"
-  },
-  {
-   "id": "481785",
-   "course": "ІУ:ЦВ",
-   "title": "Строк Семестровий іспит ДЕННА ФОРМА спливає",
-   "due": "2026-12-25T00:00+02:00",
-   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798149600"
-  },
   {
    "id": "576597",
    "course": "ЕМ1ДІМНім2026",
    "title": "Залікова робота (зимовий семестр) доступно",
    "due": "2026-12-25T12:00+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798192800"
+  },
+  {
+   "id": "481785",
+   "course": "ІУ:ЦВ",
+   "title": "Строк Семестровий іспит ДЕННА ФОРМА спливає",
+   "due": "2026-12-30T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798581600"
   },
   {
    "id": "566360",
