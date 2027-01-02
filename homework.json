@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 00:59",
+ "updated": "2027-01-02 06:00",
  "items": [
   {
    "id": "481785",
@@ -28,6 +28,13 @@
    "title": "Екзаменаційний тест закрито",
    "due": "2027-01-02T15:00+02:00",
    "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1798894800"
+  },
+  {
+   "id": "581429",
+   "course": "ВМТЙ",
+   "title": "Строк ЕМ-11 спливає",
+   "due": "2027-01-09T00:00+02:00",
+   "url": "https://moodle.karazin.ua/calendar/view.php?view=day&time=1799445600"
   }
  ]
 }
